@@ -145,7 +145,7 @@
     <!-- FLOATING LIQUID GLASS NAV BAR -->
     <com.google.android.material.bottomnavigation.BottomNavigationView
         android:id="@+id/bottom_navigation"
-        android:layout_width="340dp"
+        android:layout_width="380dp"
         android:layout_height="72dp"
         android:layout_centerHorizontal="true"
         android:layout_alignParentBottom="true"
@@ -153,12 +153,12 @@
         android:background="@drawable/liquid_glass_nav"
         android:elevation="20dp"
         android:paddingTop="6dp"
-        android:paddingBottom="6dp"
+        android:paddingBottom="2dp"
         app:itemIconTint="@null"
         app:itemIconSize="26dp"
         app:itemTextColor="@color/nav_text_selector"
         app:itemActiveIndicatorStyle="@style/LiquidGlassPill"
-        app:labelVisibilityMode="labeled"
+        app:labelVisibilityMode="auto"
         app:menu="@menu/bottom_nav_menu"/>
 
     <!-- CONTROLS OVERLAY -->
@@ -179,7 +179,7 @@
             android:layout_marginBottom="12dp"
             app:fabSize="mini"
             app:srcCompat="@android:drawable/stat_notify_sync"
-            app:backgroundTint="@color/purple_primary"
+            app:backgroundTint="@color/purple_indicator"
             app:tint="#FFFFFF"
             android:contentDescription="Refresh"/>
 
@@ -190,7 +190,7 @@
             android:layout_height="wrap_content"
             app:fabSize="mini"
             app:srcCompat="@android:drawable/ic_menu_close_clear_cancel"
-            app:backgroundTint="@color/purple_primary"
+            app:backgroundTint="@color/purple_indicator"
             app:tint="#FFFFFF"
             android:contentDescription="Hide Bars"/>
 
