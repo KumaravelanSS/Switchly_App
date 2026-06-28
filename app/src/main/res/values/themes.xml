@@ -10,4 +10,8 @@
         <item name="colorOnPrimary">@android:color/white</item>
         <item name="colorOnSecondary">@android:color/black</item>
     </style>
+
+    <style name="LiquidGlassPill" parent="">
+        <item name="android:background">@drawable/liquid_glass_pill</item>
+    </style>
 </resources>

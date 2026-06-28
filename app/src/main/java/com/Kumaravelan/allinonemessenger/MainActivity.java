@@ -437,14 +437,22 @@ public class MainActivity extends AppCompatActivity {
         webSettings.setMediaPlaybackRequiresUserGesture(false);
         webSettings.setMixedContentMode(WebSettings.MIXED_CONTENT_ALWAYS_ALLOW);
 
-        // HIDE ON SCROLL: Hide bars when scrolling down, show when scrolling up
-        webView.setOnScrollChangeListener((v, scrollX, scrollY, oldScrollX, oldScrollY) -> {
-            if (scrollY > oldScrollY && scrollY > 20) {
-                enterImmersiveMode();
-            } else if (scrollY < oldScrollY) {
-                exitImmersiveMode();
-            }
-        });
+        // Prevent automatic focus on load
+        webView.setFocusable(true);
+        webView.setFocusableInTouchMode(true);
+        webView.clearFocus();
+
+        // HIDE ON SCROLL: Only for Instagram to maximize Reel viewing area
+        // HIDE ON SCROLL: Only for Instagram to maximize Reel viewing area
+        if (tabId == R.id.nav_instagram) {
+            webView.setOnScrollChangeListener((v, scrollX, scrollY, oldScrollX, oldScrollY) -> {
+                // Only hide when scrolling down. 
+                // Once hidden, it stays hidden until the manual button is clicked.
+                if (scrollY > oldScrollY && Math.abs(scrollY - oldScrollY) > 20 && scrollY > 50) {
+                    if (!isImmersive) enterImmersiveMode();
+                }
+            });
+        }
 
         CookieManager.getInstance().setAcceptCookie(true);
         CookieManager.getInstance().setAcceptThirdPartyCookies(webView, true);
