@@ -1,11 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="LiquidGlassPill">
-        <item name="android:color">#00000000</item>
-        <item name="shapeAppearance">@style/LiquidGlassPillShape</item>
-    </style>
-
-    <style name="LiquidGlassPillShape" parent="">
-        <item name="cornerSize">14dp</item>
-    </style>
+    <!-- Styles moved to themes.xml to avoid duplication -->
 </resources>
