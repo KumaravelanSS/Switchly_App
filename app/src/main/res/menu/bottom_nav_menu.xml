@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_whatsapp"
+        android:icon="@drawable/_2062095_application_chat_communication_logo_whatsapp_icon"
+        android:title="WhatsApp" />
+    <item
+        android:id="@+id/nav_telegram"
+        android:icon="@drawable/telegram_logo"
+        android:title="Telegram" />
+    <item
+        android:id="@+id/nav_instagram"
+        android:icon="@drawable/instagram_logo_2016"
+        android:title="Instagram" />
+    <item
+        android:id="@+id/nav_gmail"
+        android:icon="@drawable/gmail_icon__2026_"
+        android:title="Gmail" />
+    <item
+        android:id="@+id/nav_youtube"
+        android:icon="@drawable/youtube_social_red_circle__2017_"
+        android:title="YouTube" />
+</menu>

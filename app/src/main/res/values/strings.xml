@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Switchly</string>
+    <string name="loading_initializing">Initializing…</string>
+    <string name="error_no_internet">No Internet Connection</string>
+    <string name="error_no_internet_description">Please check your network try again.</string>
+    <string name="action_try_again">Try Again</string>
+    <string name="connecting">Connecting…</string>
+    <string name="loading_almost_done">Almost done…</string>
+</resources>
