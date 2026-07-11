@@ -1,4 +1,4 @@
-# 📱 Switchly
+# Switchly
 Switchly is a lightweight Android application that has multiple popular web services into a single app using WebView. It is designed to provide a seamless browsing experience while preserving user sessions and reducing the need to switch between multiple applications which is under development.
 
 #Features
@@ -17,6 +17,7 @@ Switchly is a lightweight Android application that has multiple popular web serv
 - Refresh functionality
 - Back navigation support
 - Loading indicator
+- Custom network error handling page instanly pops up when the network is disconnected.
 
 Built With
 - Java
@@ -44,13 +45,6 @@ git clone https://github.com/KumaravelanSS/Switchly.git
 
 3. Build and run on an Android device or emulator.
 
-# Project Structure
-app/
- ├── activities/
- ├── adapters/
- ├── utils/
- ├── layouts/
- └── resources/
 
 #Challenges Solved
 - Preserving WebView state while changing Webviews
@@ -68,11 +62,11 @@ app/
 - AI-powered quick actions
 - Native notifications
 
-## Author
-Kumaravelan S S
-B.Tech Computer Science and Engineering Student
-Amrita Vishwa Vidyapeetham
-bangalore.
+# Author
+Kumaravelan S S,
+B.Tech Computer Science and Engineering Student,
+Amrita Vishwa Vidyapeetham,
+Bangalore.
 ---
 
 ⭐ If you like this project, consider giving it a star!
